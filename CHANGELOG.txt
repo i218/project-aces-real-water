@@ -1,0 +1,6 @@
+[h1]Project Aces - Real Water Aircraft Compatibility — 0.0.1[/h1]
+[list]
+[*]Moved the aircraft protection out of Project Aces Core. Works with standalone aircraft packs and can be installed without Project Aces Core.
+[*]Protects the aircraft in the Highway catalog, imports Project Aces Core and AviationCore registrations and provides opt-in script registration for other aircraft.
+[*]Filters Real Water's update in singleplayer and multiplayer. Other world queries still see the complete vehicle set.
+[/list]
