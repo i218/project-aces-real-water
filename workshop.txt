@@ -3,9 +3,33 @@ title=Project Aces - Real Water Aircraft Compatibility
 description=[h1]Real Water Aircraft Compatibility[/h1]
 description=Fly over rivers and lakes without Real Water treating your aircraft like a submerged car. The add-on excludes supported aircraft from Real Water's vehicle flooding and engine-stall processing. Actual water contact is handled by the aircraft mod where it supplies those mechanics.
 description=
-description=Supports Project Aces aircraft, the Cessna pack, MiG-29, Huey, Nightfang, SuperCobra and additional light aircraft and helicopters. Reads registrations from Project Aces Core and AviationCore when present.
+description=[h2]Supported aircraft mods[/h2]
+description=Enable the aircraft mod you want to fly. The full list below works with this add-on on its own.
+description=[list]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824481785]Project Aces - F-16CM Block 40 Fighting Falcon[/url]
+description=[*]Project Aces - Dassault Rafale B (local build)
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3794278331]Cessna 172 Plane Pack[/url] (Cessna 172, PA-18 Super Cub and Midwest Hornet)
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790837432]MiG-29 Jet[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3409723807]UH-1B Helicopter[/url] by User
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786074122]MH-92 Nightfang[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3814489502]AH-1 SuperCobra[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824297397]Scrap Copters[/url] (Scrap Minicopter)
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811987208]Chinook[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3813112276]Black Hawk[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3821934230]UH-1 Huey[/url] by Kafeena
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (factory and homemade)
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca and Hellcat, all 12 liveries)
+description=[/list]
+description=
+description=[h2]Optional integrations[/h2]
+description=Reads aircraft registrations from Project Aces Core and AviationCore. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3847494870]AceProject - Highway[/url] and current Core enabled, new Highway aircraft are picked up automatically.
 description=
 description=Requires Real Water and Zombie Buddy. Enable matching mod sets on the server and clients for multiplayer.
+description=[h2]Workshop ID / Mod ID[/h2]
+description=Workshop ID: [b]3848895581[/b]
 description=Mod ID: [b]AcesRealWaterCompatibility[/b]
 tags=Build 42;Multiplayer;Vehicles
 visibility=public

@@ -6,7 +6,8 @@ local function importRegistries()
     if now<nextScan and nextScan-now<=1000 then return end
     nextScan=now+1000
 
-    local aces=VSC and VSC.Registry and VSC.Registry.vehicles
+    local core=VSC and VSC.Registry
+    local aces=core and (core.aircraftScripts or core.vehicles)
     if aces then
         for script in pairs(aces) do AcesRealWaterRegisterAircraft(script) end
     end

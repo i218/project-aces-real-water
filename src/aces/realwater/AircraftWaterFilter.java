@@ -10,17 +10,21 @@ import zombie.iso.IsoCell;
 import zombie.vehicles.BaseVehicle;
 
 public final class AircraftWaterFilter {
-    private static final Pattern SCRIPT_ID = Pattern.compile("[a-zA-Z0-9_]+[.][a-zA-Z0-9_]+");
+    private static final Pattern SCRIPT_ID = Pattern.compile("[a-zA-Z0-9_]+[.][a-zA-Z0-9_.-]+");
     private static final Set<String> aircraft = ConcurrentHashMap.newKeySet();
     private static final ThreadLocal<ArrayDeque<Scope>> updates = new ThreadLocal<>();
 
     static {
+        // Standalone coverage for the Highway catalog when Core is absent.
         aircraft.addAll(Set.of(
             "Base.VSCF16Block40", "Base.VSCRafaleB",
             "Base.Cessna172", "Base.PA18SuperCub", "Base.MidwestHornet", "Base.MiG29",
             "Base.UH1BHuey", "Base.MH92Nightfang", "Base.AH1SuperCobra", "Base.UH1",
             "Base.ScrapMinicopter", "Base.Chinook", "Base.BlackHawk", "Base.LittleBird",
-            "Base.Gyrocopter", "Base.HomemadeGyro", "Base.LV93BusinessJet"
+            "Base.Gyrocopter", "Base.HomemadeGyro", "Base.LV93BusinessJet", "Base.AirBuzzSparrow",
+            "Base.NyxHummingbirdOlive", "Base.NyxHummingbirdDigital", "Base.NyxHummingbirdBlack", "Base.NyxHummingbirdUrban",
+            "Base.NyxOrcaHex", "Base.NyxOrcaDigital", "Base.NyxOrcaBlack", "Base.NyxOrcaBlue",
+            "Base.NyxHellcatGreen", "Base.NyxHellcatDigital", "Base.NyxHellcatLdf", "Base.NyxHellcatBlack"
         ));
     }
 

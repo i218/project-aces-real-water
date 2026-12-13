@@ -1,3 +1,9 @@
+[h1]Project Aces - Real Water Aircraft Compatibility — 0.0.2[/h1]
+[list]
+[*]Added Cumulus Sparrow and all 12 FTZ Hummingbird, Orca and Hellcat liveries. All aircraft in the current Highway catalog work with this add-on on its own.
+[*]When Project Aces Core and Highway are active, the add-on reads Highway's aircraft registrations automatically.
+[/list]
+
 [h1]Project Aces - Real Water Aircraft Compatibility — 0.0.1[/h1]
 [list]
 [*]Moved the aircraft protection out of Project Aces Core. Works with standalone aircraft packs and can be installed without Project Aces Core.

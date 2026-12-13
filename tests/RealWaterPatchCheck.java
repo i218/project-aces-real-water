@@ -70,11 +70,15 @@ public final class RealWaterPatchCheck {
 
         var plane = vehicle("Cessna172");
         var rotorcraft = vehicle("UH1BHuey");
+        var sparrow = vehicle("AirBuzzSparrow");
+        var ftz = vehicle("NyxHellcatLdf");
         var car = vehicle("FixtureCar");
         var custom = vehicle("FixtureAircraft");
         var cell = (IsoCell)allocate(IsoCell.class);
         var other = (IsoCell)allocate(IsoCell.class);
-        Set<BaseVehicle> all = new HashSet<>(Set.of(plane, rotorcraft, car, custom));
+        var protectedVehicles = Set.of(plane, rotorcraft, sparrow, ftz, custom);
+        Set<BaseVehicle> all = new HashSet<>(protectedVehicles);
+        all.add(car);
         check(AircraftWaterFilter.register("Base.FixtureAircraft"), "custom opt-in");
         check(!AircraftWaterFilter.register("FixtureAircraft"), "partial ID accepted");
         AircraftWaterFilter.enter(cell);
@@ -84,13 +88,13 @@ public final class RealWaterPatchCheck {
         AircraftWaterFilter.exit();
         check(AircraftWaterFilter.vehicles(cell, all).equals(Set.of(car)), "nested scope lost");
         AircraftWaterFilter.exit();
-        check(AircraftWaterFilter.vehicles(cell, all) == all && all.size() == 4, "world set altered");
+        check(AircraftWaterFilter.vehicles(cell, all) == all && all.size() == protectedVehicles.size() + 1, "world set altered");
 
         Class<?> water = Class.forName("com.realwater.RwVehicles");
         instrumentation.redefineClasses(
             new ClassDefinition(water, patch(water, PatchRealWaterUpdate.class, "update")),
             new ClassDefinition(IsoCell.class, patch(IsoCell.class, PatchScopedVehicleList.class, "getVehicles")));
-        field(IsoCell.class, "vehicles").set(cell, new HashSet<>(Set.of(plane, rotorcraft, custom)));
+        field(IsoCell.class, "vehicles").set(cell, new HashSet<>(protectedVehicles));
         @SuppressWarnings("unchecked")
         var state = (Map<BaseVehicle, float[]>)field(water, "state").get(null);
         var update = water.getDeclaredMethod("update", IsoCell.class, float.class);
@@ -98,12 +102,10 @@ public final class RealWaterPatchCheck {
         for (String mode : new String[]{"singleplayer", "client", "dedicated"}) {
             GameClient.client = mode.equals("client");
             GameServer.server = mode.equals("dedicated");
-            state.put(plane, new float[15]);
-            state.put(rotorcraft, new float[15]);
-            state.put(custom, new float[15]);
+            for (var aircraft : protectedVehicles) state.put(aircraft, new float[15]);
             update.invoke(null, cell, .1f);
             check(state.isEmpty(), "stale Real Water state in " + mode);
-            check(cell.getVehicles().equals(Set.of(plane, rotorcraft, custom)), "world query filtered in " + mode);
+            check(cell.getVehicles().equals(protectedVehicles), "world query filtered in " + mode);
         }
         try {
             update.invoke(null, null, .1f);

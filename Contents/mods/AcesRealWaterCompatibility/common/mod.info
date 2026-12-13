@@ -1,6 +1,6 @@
 name=Project Aces - Real Water Aircraft Compatibility
 id=AcesRealWaterCompatibility
 description=Keeps aircraft out of Real Water's road-vehicle processing. Supports Project Aces and standalone aircraft packs.
-modversion=0.0.1
+modversion=0.0.2
 versionMin=42.22
 require=\RealWater,\ZombieBuddy
