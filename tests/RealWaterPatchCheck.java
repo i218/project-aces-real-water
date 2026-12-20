@@ -50,6 +50,9 @@ public final class RealWaterPatchCheck {
         script.setModule(module);
         field(VehicleScript.class, "name").set(script, name);
         field(BaseVehicle.class, "script").set(vehicle, script);
+        var transform = new zombie.core.physics.Transform();
+        transform.basis.zero(); // No horizontal vector, so wet() needs no real map.
+        field(BaseVehicle.class, "jniTransform").set(vehicle, transform);
         return vehicle;
     }
 
@@ -64,8 +67,11 @@ public final class RealWaterPatchCheck {
 
     public static void main(String[] args) throws Exception {
         Path game = Path.of(args[0]);
-        zombie.core.random.RandStandard.INSTANCE.init();
-        zombie.ZomboidFileSystem.instance.base.set(game.toFile());
+        var fs = zombie.ZomboidFileSystem.instance;
+        fs.base.set(game.toFile());
+        var workdir = (zombie.ZomboidFileSystem.PZFolder)field(zombie.ZomboidFileSystem.class, "workdir").get(fs);
+        workdir.set(game.resolve("media").toFile());
+        zombie.Lua.LuaManager.init();
         zombie.SandboxOptions.getInstance();
 
         var plane = vehicle("Cessna172");
@@ -76,7 +82,7 @@ public final class RealWaterPatchCheck {
         var custom = vehicle("FixtureAircraft");
         var cell = (IsoCell)allocate(IsoCell.class);
         var other = (IsoCell)allocate(IsoCell.class);
-        var protectedVehicles = Set.of(plane, rotorcraft, sparrow, ftz, custom);
+        var protectedVehicles = Set.of(plane, rotorcraft, sparrow, ftz, custom, vehicle("VSCF16Block40"), vehicle("VSCRafaleB"));
         Set<BaseVehicle> all = new HashSet<>(protectedVehicles);
         all.add(car);
         check(AircraftWaterFilter.register("Base.FixtureAircraft"), "custom opt-in");
@@ -91,22 +97,43 @@ public final class RealWaterPatchCheck {
         check(AircraftWaterFilter.vehicles(cell, all) == all && all.size() == protectedVehicles.size() + 1, "world set altered");
 
         Class<?> water = Class.forName("com.realwater.RwVehicles");
+        // Only the map lookup is stubbed. Real Water still runs its own wet() and altitude checks.
+        instrumentation.redefineClasses(new ClassDefinition(BaseVehicle.class,
+            new ByteBuddy().redefine(BaseVehicle.class).method(ElementMatchers.named("getSquare"))
+                .intercept(net.bytebuddy.implementation.StubMethod.INSTANCE).make().getBytes()));
+        // Real Water 1.0.6 classifies boats only after its altitude guard.
+        var update = water.getDeclaredMethod("update", IsoCell.class, float.class);
+        update.setAccessible(true);
+        var boats = (Map<?, ?>)field(water, "boats").get(null);
+        float level = field(water, "LEVEL").getFloat(null);
+        field(IsoCell.class, "vehicles").set(cell, new HashSet<>(Set.of(plane)));
+        GameClient.client = true;
+        for (float height : new float[]{0.76f, 0.75f, 0.74f}) {
+            boats.clear();
+            plane.jniTransform.origin.y = height * level;
+            update.invoke(null, cell, .1f);
+            check(boats.containsKey("Cessna172") == (height <= .75f), "native threshold " + height);
+        }
+        plane.jniTransform.origin.y = 0f;
+        boats.clear();
         instrumentation.redefineClasses(
             new ClassDefinition(water, patch(water, PatchRealWaterUpdate.class, "update")),
             new ClassDefinition(IsoCell.class, patch(IsoCell.class, PatchScopedVehicleList.class, "getVehicles")));
         field(IsoCell.class, "vehicles").set(cell, new HashSet<>(protectedVehicles));
         @SuppressWarnings("unchecked")
         var state = (Map<BaseVehicle, float[]>)field(water, "state").get(null);
-        var update = water.getDeclaredMethod("update", IsoCell.class, float.class);
-        update.setAccessible(true);
         for (String mode : new String[]{"singleplayer", "client", "dedicated"}) {
             GameClient.client = mode.equals("client");
             GameServer.server = mode.equals("dedicated");
             for (var aircraft : protectedVehicles) state.put(aircraft, new float[15]);
             update.invoke(null, cell, .1f);
+            check(boats.isEmpty(), "Real Water classified protected aircraft in " + mode);
             check(state.isEmpty(), "stale Real Water state in " + mode);
             check(cell.getVehicles().equals(protectedVehicles), "world query filtered in " + mode);
         }
+        field(IsoCell.class, "vehicles").set(cell, new HashSet<>(Set.of(plane, car)));
+        update.invoke(null, cell, .1f);
+        check(boats.keySet().equals(Set.of("FixtureCar")), "mixed cell classification");
         try {
             update.invoke(null, null, .1f);
             throw new AssertionError("exception fixture did not throw");

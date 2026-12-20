@@ -1,7 +1,9 @@
 version=1
 title=Project Aces - Real Water Aircraft Compatibility
 description=[h1]Real Water Aircraft Compatibility[/h1]
-description=Fly over rivers and lakes without Real Water treating your aircraft like a submerged car. The add-on excludes supported aircraft from Real Water's vehicle flooding and engine-stall processing. Actual water contact is handled by the aircraft mod where it supplies those mechanics.
+description=Real Water 1.0.6 skips vehicles whose physics height exceeds 0.75 of a game floor. Some aircraft mods show the aircraft in flight while its physics body stays near the surface.
+description=
+description=This add-on keeps supported aircraft out of Real Water's car flooding and engine shutdown logic at any height, including low passes and water contact. The aircraft mod handles water landings. This add-on does not make aircraft float.
 description=
 description=[h2]Supported aircraft mods[/h2]
 description=Enable the aircraft mod you want to fly. The full list below works with this add-on on its own.
@@ -28,8 +30,5 @@ description=[h2]Optional integrations[/h2]
 description=Reads aircraft registrations from Project Aces Core and AviationCore. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3847494870]AceProject - Highway[/url] and current Core enabled, new Highway aircraft are picked up automatically.
 description=
 description=Requires Real Water and Zombie Buddy. Enable matching mod sets on the server and clients for multiplayer.
-description=[h2]Workshop ID / Mod ID[/h2]
-description=Workshop ID: [b]3848895581[/b]
-description=Mod ID: [b]AcesRealWaterCompatibility[/b]
 tags=Build 42;Multiplayer;Vehicles
 visibility=public

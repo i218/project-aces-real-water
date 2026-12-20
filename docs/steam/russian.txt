@@ -1,0 +1,33 @@
+[h1]Совместимость авиации с Real Water[/h1]
+Real Water 1.0.6 пропускает технику, если её высота в физическом движке превышает 0,75 игрового этажа. В некоторых авиамодах самолёт уже в воздухе, а его физическая модель остаётся у поверхности.
+
+Аддон защищает поддерживаемые самолёты и вертолёты от автомобильной механики затопления и остановки двигателя Real Water на любой высоте, в том числе при бреющем полёте и касании воды. За приводнение отвечает сам авиамод. Аддон не добавляет плавучесть.
+
+[h2]Поддерживаемые моды[/h2]
+Включите мод с нужной вам техникой и его зависимости. Поддержка всех моделей из списка уже встроена в аддон.
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824481785]Project Aces - F-16CM Block 40 Fighting Falcon[/url]
+[*]Project Aces - Dassault Rafale B (локальная сборка)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3794278331]Cessna 172 Plane Pack[/url] (Cessna 172, PA-18 Super Cub и Midwest Hornet)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790837432]MiG-29 Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3409723807]UH-1B Helicopter[/url] от User
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786074122]MH-92 Nightfang[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3814489502]AH-1 SuperCobra[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824297397]Scrap Copters[/url] (Scrap Minicopter)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811987208]Chinook[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3813112276]Black Hawk[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3821934230]UH-1 Huey[/url] от Kafeena
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (заводской и самодельный)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca и Hellcat, все 12 вариантов окраски)
+[/list]
+
+[h2]Дополнительные интеграции[/h2]
+Аддон также распознаёт технику, зарегистрированную в Project Aces Core и AviationCore. Если включены [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3847494870]AceProject - Highway[/url] и актуальная версия Project Aces Core, новые модели из списка поддержки Highway добавляются автоматически.
+
+Требуются Real Water и Zombie Buddy. В мультиплеере включите одинаковый набор модов на сервере и у клиентов.
+
+Workshop ID: [b]3848895581[/b]
+Mod ID: [b]AcesRealWaterCompatibility[/b]

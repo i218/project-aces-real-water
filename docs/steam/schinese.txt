@@ -1,0 +1,33 @@
+[h1]Real Water 飞行器兼容补丁[/h1]
+Real Water 1.0.6 会跳过物理高度超过游戏中 0.75 层楼的载具。有些飞行器模组中，飞机看起来已经升空，但物理模型仍贴近水面。
+
+本补丁让受支持的飞机和直升机在任何高度都不受 Real Water 的汽车进水和发动机熄火机制影响，包括低空掠过和接触水面时。水上降落由飞行器模组处理，本补丁不会额外提供浮力。
+
+[h2]支持的飞行器模组[/h2]
+启用你想驾驶的飞行器模组及其依赖项即可。下列机型均已内置支持。
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824481785]Project Aces - F-16CM Block 40 Fighting Falcon[/url]
+[*]Project Aces - Dassault Rafale B (本地版本)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3794278331]Cessna 172 Plane Pack[/url] (Cessna 172, PA-18 Super Cub 和 Midwest Hornet)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790837432]MiG-29 Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3409723807]UH-1B Helicopter[/url]（作者 User）
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786074122]MH-92 Nightfang[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3814489502]AH-1 SuperCobra[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824297397]Scrap Copters[/url] (Scrap Minicopter)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811987208]Chinook[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3813112276]Black Hawk[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3821934230]UH-1 Huey[/url]（作者 Kafeena）
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (工厂制造和自制两种型号)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca 和 Hellcat，涵盖全部 12 种涂装)
+[/list]
+
+[h2]可选联动[/h2]
+本补丁也会读取 Project Aces Core 和 AviationCore 中注册的飞行器。如果同时启用了 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3847494870]AceProject - Highway[/url] 和最新版 Project Aces Core，Highway 新增支持的机型也会自动生效。
+
+需要 Real Water 和 Zombie Buddy。联机时，服务器和客户端需启用相同的模组。
+
+Workshop ID: [b]3848895581[/b]
+Mod ID: [b]AcesRealWaterCompatibility[/b]

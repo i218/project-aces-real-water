@@ -1,0 +1,33 @@
+[h1]Real Water Aircraft Compatibility[/h1]
+Real Water 1.0.6 skips vehicles whose physics height exceeds 0.75 of a game floor. Some aircraft mods show the aircraft in flight while its physics body stays near the surface.
+
+This add-on keeps supported aircraft out of Real Water's car flooding and engine shutdown logic at any height, including low passes and water contact. The aircraft mod handles water landings. This add-on does not make aircraft float.
+
+[h2]Supported aircraft mods[/h2]
+Enable the aircraft mod you want to fly. The full list below works with this add-on on its own.
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824481785]Project Aces - F-16CM Block 40 Fighting Falcon[/url]
+[*]Project Aces - Dassault Rafale B (local build)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3794278331]Cessna 172 Plane Pack[/url] (Cessna 172, PA-18 Super Cub and Midwest Hornet)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790837432]MiG-29 Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3409723807]UH-1B Helicopter[/url] by User
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3786074122]MH-92 Nightfang[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3814489502]AH-1 SuperCobra[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3824297397]Scrap Copters[/url] (Scrap Minicopter)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3811987208]Chinook[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3813112276]Black Hawk[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3821934230]UH-1 Huey[/url] by Kafeena
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (factory and homemade)
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca and Hellcat, all 12 liveries)
+[/list]
+
+[h2]Optional integrations[/h2]
+Reads aircraft registrations from Project Aces Core and AviationCore. With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3847494870]AceProject - Highway[/url] and current Core enabled, new Highway aircraft are picked up automatically.
+
+Requires Real Water and Zombie Buddy. Enable matching mod sets on the server and clients for multiplayer.
+
+Workshop ID: [b]3848895581[/b]
+Mod ID: [b]AcesRealWaterCompatibility[/b]
