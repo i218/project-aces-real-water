@@ -20,7 +20,8 @@ Enable the aircraft mod you want to fly. The full list below works with this add
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (factory and homemade)
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cirrus SF50 Vision Jet (formerly Cumulus Sparrow)[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3803984183]Project A-Life[/url] — NPC helicopters
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca and Hellcat, all 12 liveries)
 [/list]
 

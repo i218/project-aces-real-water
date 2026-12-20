@@ -4,17 +4,17 @@
     "english": {
       "title": "Project Aces - Real Water Aircraft Compatibility",
       "descriptionFile": "english.txt",
-      "sha256": "b6a8386432919834458e29788619ce176227c97aaf54a9f82085aefce746a49c"
+      "sha256": "fb4462b16c3707ade4e9527d2f5213811e20b2439bb52eb61ad5823a533f2582"
     },
     "russian": {
       "title": "Project Aces - Real Water Aircraft Compatibility",
       "descriptionFile": "russian.txt",
-      "sha256": "3d5417ff6446304906081de58de4583775a0e295e6e9d930ce4a6f9bf8b2867d"
+      "sha256": "432ab2bad0022e5121528c1c326d13562288da332f620495c16c2789e01b60b5"
     },
     "schinese": {
       "title": "Project Aces - Real Water Aircraft Compatibility",
       "descriptionFile": "schinese.txt",
-      "sha256": "7c686857746aaaaa913a841a1773310000973f5f419f314c8ca5aabbba0c73e6"
+      "sha256": "31745876d019d4f3191a4b7a760c09a55a9fa36cb9c677f4aa1f76df5373485a"
     }
   }
 }

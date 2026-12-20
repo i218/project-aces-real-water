@@ -20,7 +20,8 @@ Real Water 1.0.6 会跳过物理高度超过游戏中 0.75 层楼的载具。有
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367]Little Bird[/url]
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599]Gyrocopters[/url] (工厂制造和自制两种型号)
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890]LV-93 Business Jet[/url]
-[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cumulus Sparrow[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345]Cirrus SF50 Vision Jet（原 Cumulus Sparrow）[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3803984183]Project A-Life[/url] — NPC 直升机
 [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218]FTZ Helicopters[/url] (Hummingbird, Orca 和 Hellcat，涵盖全部 12 种涂装)
 [/list]
 

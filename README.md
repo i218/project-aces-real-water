@@ -26,7 +26,8 @@
 - [Little Bird](https://steamcommunity.com/sharedfiles/filedetails/?id=3807588367)
 - [Gyrocopters](https://steamcommunity.com/sharedfiles/filedetails/?id=3819451599) (factory and homemade)
 - [LV-93 Business Jet](https://steamcommunity.com/sharedfiles/filedetails/?id=3822736890)
-- [Cumulus Sparrow](https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345)
+- [Project A-Life — вертолёты NPC](https://steamcommunity.com/sharedfiles/filedetails/?id=3803984183)
+- [Cirrus SF50 Vision Jet (ранее Cumulus Sparrow)](https://steamcommunity.com/sharedfiles/filedetails/?id=3842315345)
 - [FTZ Helicopters](https://steamcommunity.com/sharedfiles/filedetails/?id=3825500218) (Hummingbird, Orca and Hellcat, all 12 liveries)
 
 Аддон также читает реестры Project Aces Core и AviationCore. Начиная с Core 0.0.245 и Highway 0.0.43, новые борта Highway подхватываются автоматически, если оба мода включены.
@@ -48,7 +49,7 @@ Core 0.0.229 передаёт обход этому аддону. Для обн�
 Сценарий создаёт временный каталог, копирует туда штатную `stdlib.lua`, компилирует тест и собирает агент Java. Открывать игру и загружать сохранение не нужно.
 
 - До применения фильтра стенд проверяет, дошёл ли Cessna 172 до классификации транспорта на высотах 0,74, 0,75 и 0,76 этажа.
-- После применения фильтра через преобразователь Zombie Buddy проверяются F‑16, Rafale B, Cessna 172, UH‑1B, Sparrow, Hellcat и регистрация сторонней модели в режимах одиночной игры, клиента и сервера. Тест проверяет очистку состояния Real Water и доступность бортов для остальных систем.
+- После применения фильтра через преобразователь Zombie Buddy проверяются F‑16, Rafale B, Cessna 172, UH‑1B, Cirrus SF50, оба вертолёта Project A-Life, Hellcat и регистрация сторонней модели в режимах одиночной игры, клиента и сервера. Тест проверяет очистку состояния Real Water и доступность бортов для остальных систем.
 - В смешанной группе Real Water продолжает обрабатывать автомобиль. Отдельно проверяется выход из фильтра при исключении.
 
 Стенд использует настоящие JAR и тестовые объекты транспорта. В отдельной JVM запрос квадрата карты возвращает null. Проверка охватывает фильтрацию и переключение флагов сетевых режимов. Полёт над водой, реальный урон и сетевую сессию нужно проверять в игре.

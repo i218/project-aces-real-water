@@ -82,7 +82,7 @@ public final class RealWaterPatchCheck {
         var custom = vehicle("FixtureAircraft");
         var cell = (IsoCell)allocate(IsoCell.class);
         var other = (IsoCell)allocate(IsoCell.class);
-        var protectedVehicles = Set.of(plane, rotorcraft, sparrow, ftz, custom, vehicle("VSCF16Block40"), vehicle("VSCRafaleB"));
+        var protectedVehicles = Set.of(plane, rotorcraft, sparrow, ftz, custom, vehicle("ALifeHeli"), vehicle("ALifeBlackHawk"), vehicle("VSCF16Block40"), vehicle("VSCRafaleB"));
         Set<BaseVehicle> all = new HashSet<>(protectedVehicles);
         all.add(car);
         check(AircraftWaterFilter.register("Base.FixtureAircraft"), "custom opt-in");

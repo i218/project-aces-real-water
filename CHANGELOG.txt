@@ -1,3 +1,9 @@
+[h1]Project Aces - Real Water Aircraft Compatibility 0.0.3[/h1]
+[list]
+[*]Protected both Project A-Life NPC helicopter types from car flooding and engine shutdown, including without Project Aces Core.
+[*]Updated the aircraft list for the Cirrus SF50 Vision Jet on Xainner's Hangar. Its vehicle ID is unchanged.
+[/list]
+
 [h1]Project Aces - Real Water Aircraft Compatibility — 0.0.2[/h1]
 [list]
 [*]Added Cumulus Sparrow and all 12 FTZ Hummingbird, Orca and Hellcat liveries. All aircraft in the current Highway catalog work with this add-on on its own.
